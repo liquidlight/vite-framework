@@ -41,6 +41,7 @@ export const spritemaps = [
 			output: `spritemap-${site}.[hash][extname]`,
 			route: `spritemap-${site}`,
 			injectSvgOnDev: true,
+			gutter: 2,
 			styles: {
 				lang: 'scss',
 				filename: `./app/sites/${site}/Resources/Private/Css/src/_sprite.scss`,
