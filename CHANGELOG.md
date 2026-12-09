@@ -1,3 +1,15 @@
+# 2.1.0
+
+**9th December 2026**
+
+#### Feature
+
+- Add gutter to sprite files (#7)
+
+#### Fix
+
+- Add content hash to SVG spritemap filenames (#5)
+
 # 2.0.0
 
 **19th October 2026**
